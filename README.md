@@ -1,6 +1,6 @@
 # RoboCup Home Service Robot Simulation Planner
 
-A task planning and reasoning system for the **Home Service Robot Simulation** project in the **China Robot Competition & RoboCup Robot World Cup China Championship**.The main contributors to this project in 2025 throughout this year were Siyu Liu and Airong Xie.
+A task planning and reasoning system for the **Home Service Robot Simulation** project in the **China Robot Competition & RoboCup Robot World Cup China Championship**.The main contributors to this project in 2025 throughout this year were @Cassieuil and @MengZhouAXR.
 
 ## Overview
 
